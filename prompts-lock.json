@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 1,
+  "prompts": {
+    "multimodal_agent": {
+      "version": 2,
+      "versionId": "E9DjuEpqZXpLV5U_QD3WK",
+      "materialized": "prompts/multimodal_agent.prompt.yaml"
+    },
+    "resume_improver": {
+      "version": 0,
+      "versionId": "local",
+      "materialized": "prompts/resume_improver.prompt.yaml"
+    }
+  }
+}

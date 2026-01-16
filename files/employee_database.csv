@@ -1,0 +1,26 @@
+employee_id,first_name,last_name,email,department,job_title,hire_date,salary,performance_rating,years_experience,location,manager_id,status
+EMP001,Sarah,Johnson,sarah.johnson@company.com,Engineering,Senior Software Engineer,2019-03-15,125000,4.5,8,San Francisco,EMP010,Active
+EMP002,Michael,Chen,michael.chen@company.com,Engineering,Software Engineer,2021-06-01,95000,4.2,4,San Francisco,EMP001,Active
+EMP003,Emily,Rodriguez,emily.rodriguez@company.com,Marketing,Marketing Manager,2018-09-20,98000,4.8,10,New York,EMP011,Active
+EMP004,James,Williams,james.williams@company.com,Sales,Sales Representative,2022-01-10,72000,3.9,2,Chicago,EMP012,Active
+EMP005,Amanda,Lee,amanda.lee@company.com,Engineering,DevOps Engineer,2020-04-22,110000,4.6,6,San Francisco,EMP001,Active
+EMP006,David,Brown,david.brown@company.com,HR,HR Specialist,2019-11-05,68000,4.0,5,New York,EMP013,Active
+EMP007,Jessica,Martinez,jessica.martinez@company.com,Finance,Financial Analyst,2021-02-14,82000,4.3,3,Chicago,EMP014,Active
+EMP008,Robert,Taylor,robert.taylor@company.com,Engineering,Junior Developer,2023-07-01,75000,3.8,1,Remote,EMP001,Active
+EMP009,Lisa,Anderson,lisa.anderson@company.com,Marketing,Content Specialist,2022-05-18,65000,4.1,2,New York,EMP003,Active
+EMP010,Christopher,Thomas,christopher.thomas@company.com,Engineering,Engineering Director,2015-01-20,175000,4.9,15,San Francisco,,Active
+EMP011,Jennifer,Jackson,jennifer.jackson@company.com,Marketing,VP of Marketing,2016-08-10,165000,4.7,12,New York,,Active
+EMP012,Daniel,White,daniel.white@company.com,Sales,Sales Director,2017-03-25,155000,4.4,11,Chicago,,Active
+EMP013,Michelle,Harris,michelle.harris@company.com,HR,HR Director,2016-05-30,140000,4.6,13,New York,,Active
+EMP014,Kevin,Martin,kevin.martin@company.com,Finance,Finance Director,2017-09-12,160000,4.8,14,Chicago,,Active
+EMP015,Rachel,Garcia,rachel.garcia@company.com,Engineering,QA Engineer,2020-10-05,88000,4.2,5,Remote,EMP001,Active
+EMP016,Brian,Robinson,brian.robinson@company.com,Sales,Account Executive,2021-08-15,78000,4.0,3,Chicago,EMP012,Active
+EMP017,Stephanie,Clark,stephanie.clark@company.com,Engineering,Data Scientist,2019-12-01,130000,4.7,7,San Francisco,EMP010,Active
+EMP018,Andrew,Lewis,andrew.lewis@company.com,Marketing,SEO Specialist,2022-11-20,70000,3.9,2,Remote,EMP003,Active
+EMP019,Nicole,Walker,nicole.walker@company.com,Finance,Accountant,2020-06-15,75000,4.1,4,Chicago,EMP014,Active
+EMP020,Matthew,Hall,matthew.hall@company.com,Engineering,Frontend Developer,2021-09-01,92000,4.3,3,San Francisco,EMP001,Active
+EMP021,Lauren,Allen,lauren.allen@company.com,HR,Recruiter,2022-03-10,62000,4.4,2,New York,EMP013,Active
+EMP022,Jason,Young,jason.young@company.com,Sales,Sales Manager,2018-07-22,105000,4.5,9,Chicago,EMP012,Active
+EMP023,Megan,King,megan.king@company.com,Engineering,Backend Developer,2020-02-28,98000,4.4,5,Remote,EMP001,Active
+EMP024,Ryan,Wright,ryan.wright@company.com,Marketing,Graphic Designer,2021-04-12,68000,4.0,3,New York,EMP003,Active
+EMP025,Ashley,Scott,ashley.scott@company.com,Finance,Budget Analyst,2019-08-05,79000,4.2,6,Chicago,EMP014,On Leave

@@ -1,0 +1,6 @@
+{
+  "prompts": {
+    "multimodal_agent": "file:prompts/multimodal_agent.prompt.yaml",
+    "resume_improver": "file:prompts/resume_improver.prompt.yaml"
+  }
+}
