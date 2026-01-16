@@ -124,7 +124,7 @@ async def test_pdf_summarize():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully summarized the PDF document."),
+            scenario.judge(),
         ],
     )
 
@@ -161,7 +161,7 @@ async def test_pdf_extract_key_points():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully extracted key points from the PDF."),
+            scenario.judge(),
         ],
     )
 
@@ -198,7 +198,7 @@ async def test_pdf_answer_specific_question():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully answered the question based on PDF content."),
+            scenario.judge(),
         ],
     )
 
@@ -239,7 +239,7 @@ async def test_csv_employee_summary():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully analyzed the employee database and provided a summary."),
+            scenario.judge(),
         ],
     )
 
@@ -276,7 +276,7 @@ async def test_csv_salary_analysis():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully analyzed salary data and provided insights."),
+            scenario.judge(),
         ],
     )
 
@@ -313,7 +313,7 @@ async def test_csv_department_breakdown():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent provided accurate department breakdown."),
+            scenario.judge(),
         ],
     )
 
@@ -350,7 +350,7 @@ async def test_csv_performance_insights():
                 ]
             }),
             scenario.agent(),
-            scenario.succeed("Agent successfully identified top performers and provided insights."),
+            scenario.judge(),
         ],
     )
 
